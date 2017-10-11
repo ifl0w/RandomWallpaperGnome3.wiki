@@ -60,3 +60,12 @@ Request URL: `http://www.bing.com/HPImageArchive.aspx?format=js&idx=0&n=1&mkt=en
 JSON Path: `$.images[0].url`
 
 Image URL prefix: `http://www.bing.com`
+
+## Google Earth View
+https://earthview.withgoogle.com
+
+Request URL: `https://raw.githubusercontent.com/limhenry/earthview/master/earthview.json`
+
+JSON Path: `$[@random].image`
+
+Image URL prefix: ` `
