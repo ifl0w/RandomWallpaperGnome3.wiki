@@ -78,7 +78,7 @@ Medium: digital2d, digital3d, traditional2d, traditional3d
 
 Categories: fantasy, archviz, comic_art, concept_art, architecture, characters, creatures, environments, game_art, illustration, industrial_design, matte_painting, mecha, science_fiction, still_life, storyboards, storytelling, surreal, texturesmaterials, transport, ui, vr, vfx, weapons
 
-Request URL: `https://www.artstation.com/random_project.json?&medium=digital2d&category=archviz`
+Request URL: `https://www.artstation.com/random_project.json?&medium=digital2d&category=fantasy`
 
 JSON Path: `$.assets[0].image_url`
 
