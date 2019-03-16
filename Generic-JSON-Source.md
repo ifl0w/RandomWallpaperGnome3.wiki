@@ -83,3 +83,16 @@ Request URL: `https://www.artstation.com/random_project.json?&medium=digital2d&c
 JSON Path: `$.assets[0].image_url`
 
 Image URL prefix: ` `
+
+## Wallpaper Abyss
+https://wall.alphacoders.com
+
+You should replace the YOUR_KEY with a valid API key in the URL.
+
+Usage of API: https://wall.alphacoders.com/api.php
+
+Request URL: `https://wall.alphacoders.com/api2.0/get.php?auth=YOUR_KEY&method=category&sort=rating&id=3&width=2560&height=1080&operator=equal`
+
+JSON Path: `$.wallpapers[@random].url_image`
+
+Image URL prefix: ` `
