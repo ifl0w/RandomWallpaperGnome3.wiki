@@ -98,9 +98,9 @@ JSON Path: `$.wallpapers[@random].url_image`
 Image URL prefix: ` `
 
 ## HD Wallpapers
-Originally from reddit, will accept PRs. Collection of nice 4K backgrounds.
-
 https://github.com/matjam/hd-wallpapers
+
+Originally from reddit, will accept PRs. Collection of nice 4K backgrounds.
 
 Request URL: `https://raw.githubusercontent.com/matjam/hd-wallpapers/master/backgrounds.json`
 
