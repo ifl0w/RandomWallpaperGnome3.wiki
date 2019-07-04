@@ -96,3 +96,14 @@ Request URL: `https://wall.alphacoders.com/api2.0/get.php?auth=YOUR_KEY&method=c
 JSON Path: `$.wallpapers[@random].url_image`
 
 Image URL prefix: ` `
+
+## HD Wallpapers
+Originally from reddit, will accept PRs. Collection of nice 4K backgrounds.
+
+https://github.com/matjam/hd-wallpapers
+
+Request URL: `https://raw.githubusercontent.com/matjam/hd-wallpapers/master/backgrounds.json`
+
+JSON Path: `$[@random].url`
+
+Image URL prefix: (blank)
