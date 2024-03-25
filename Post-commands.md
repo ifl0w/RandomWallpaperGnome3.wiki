@@ -1,11 +1,10 @@
-# Post commands
-## Available variables for scripts
+# Available variables for scripts
 * `%wallpaper_path%`
   
   The path to the wallpaper which was just applied.
 
-## Collection of example post scripts
-### Gradience
+# Collection of example post scripts
+## Gradience
 https://github.com/GradienceTeam/Gradience#readme
 
 1. Create a little script. This example only sets GTK4. See the Gradience documentation for all available options.
@@ -25,7 +24,7 @@ https://github.com/GradienceTeam/Gradience#readme
    ~~~
 1. After changing the wallpaper, the new theme colors apply to **newly** opened GTK4 applications. GTK3 applications need a re-login.
 
-### Pywal
+## Pywal
 https://github.com/dylanaraps/pywal#readme
 
 1. Call the program from the extension settings as a post command
