@@ -3,3 +3,6 @@ Welcome to the RandomWallpaperGnome3 wiki!
 
 # Configuration of a custom online source:
 You find a detailed description [here](https://github.com/ifl0w/RandomWallpaperGnome3/wiki/Generic-JSON-Source)!
+
+# Information about post commands:
+Variables and examples [here](https://github.com/ifl0w/RandomWallpaperGnome3/wiki/Post-commands)
