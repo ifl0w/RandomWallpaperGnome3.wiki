@@ -33,56 +33,104 @@ The select query could look like: `$.someKey[@random].quality[0]`
 ## Chromecast Images
 https://github.com/dconnolly/chromecast-backgrounds/
 
-Request URL:
-`https://raw.githubusercontent.com/dconnolly/chromecast-backgrounds/master/backgrounds.json`
-
-JSON Path: `$[@random].url`
-
-Image URL prefix: ` `
+* Request URL
+  ``` text
+  https://raw.githubusercontent.com/dconnolly/chromecast-backgrounds/master/backgrounds.json
+  ```
+* Image info
+  * Image JSON Path
+    ``` text
+    $[@random].url
+    ```
+* Author info
+  * Author JSON Path
+    ``` text
+    $[@random].author
+    ```
 
 ## NASA Picture of the day
 https://api.nasa.gov/api.html#apod
 
 You should replace the DEMO_KEY with a valid API key in the URL.
 
-Request URL:
-`https://api.nasa.gov/planetary/apod?api_key=DEMO_KEY&hd=true`
-
-JSON Path: `$.hdurl`
-
-Image URL prefix: ` `
+* Request URL
+  ``` text
+  https://api.nasa.gov/planetary/apod?api_key=DEMO_KEY&hd=true
+  ```
+* Image info
+  * Image JSON Path
+    ``` text
+    $.hdurl
+    ```
 
 ## Bing Picture of the day
 https://stackoverflow.com/questions/10639914/is-there-a-way-to-get-bings-photo-of-the-day
 
-Request URL: `http://www.bing.com/HPImageArchive.aspx?format=js&idx=0&n=1&mkt=en-US`
-
-JSON Path: `$.images[0].url`
-
-Image URL prefix: `http://www.bing.com`
+* Domain
+  ``` text
+  https://bing.com
+  ```
+* Request URL
+  ``` text
+  http://www.bing.com/HPImageArchive.aspx?format=js&idx=0&n=1&mkt=en-US
+  ```
+* Image info
+  * Image JSON Path
+    ``` text
+    $.images[0].url
+    ```
+  * Image URL Prefix
+    ``` text
+    https://bing.com
+    ```
 
 ## Google Earth View
 https://earthview.withgoogle.com
 
-Request URL: `https://raw.githubusercontent.com/limhenry/earthview/master/earthview.json`
-
-JSON Path: `$[@random].image`
-
-Image URL prefix: ` `
+* Request URL
+  ``` text
+  https://raw.githubusercontent.com/limhenry/earthview/master/earthview.json
+  ```
+* Image info
+  * Image JSON Path
+    ``` text
+    $[@random].image
+    ```
 
 ## Artstation
 https://www.artstation.com
-
 
 Medium: digital2d, digital3d, traditional2d, traditional3d
 
 Categories: fantasy, archviz, comic_art, concept_art, architecture, characters, creatures, environments, game_art, illustration, industrial_design, matte_painting, mecha, science_fiction, still_life, storyboards, storytelling, surreal, texturesmaterials, transport, ui, vr, vfx, weapons
 
-Request URL: `https://www.artstation.com/random_project.json?&medium=digital2d&category=fantasy`
-
-JSON Path: `$.assets[0].image_url`
-
-Image URL prefix: ` `
+* Domain
+  ``` text
+  https://www.artstation.com
+  ```
+* Request URL
+  ``` text
+  https://www.artstation.com/random_project.json?&medium=digital2d&category=fantasy
+  ```
+* Image info
+  * Image JSON Path
+    ``` text
+    $.assets[0].image_url
+    ```
+* Post info
+  * Post JSON Path
+    ``` text
+    $.permalink
+    ```
+* Author info
+  * Author JSON Path
+    ``` text
+    $.user.username
+    ```
+  * Author URL JSON Path
+    ``` text
+    $.user.permalink
+    ```
 
 ## Wallpaper Abyss
 https://wall.alphacoders.com
@@ -91,19 +139,178 @@ You should replace the YOUR_KEY with a valid API key in the URL.
 
 Usage of API: https://wall.alphacoders.com/api.php
 
-Request URL: `https://wall.alphacoders.com/api2.0/get.php?auth=YOUR_KEY&method=category&sort=rating&id=3&width=2560&height=1080&operator=equal`
-
-JSON Path: `$.wallpapers[@random].url_image`
-
-Image URL prefix: ` `
+* Domain
+  ``` text
+  https://wall.alphacoders.com
+  ```
+* Request URL
+  ``` text
+  https://wall.alphacoders.com/api2.0/get.php?auth=YOUR_KEY&method=category&sort=rating&id=3&width=2560&height=1440&operator=equal
+  ```
+* Image info
+  * Image JSON Path
+    ``` text
+    $.wallpapers[@random].url_image
+    ```
+* Post info
+  * Post JSON Path
+    ``` text
+    $.wallpapers[@random].url_page
+    ```
+* Author info
+  * Author JSON Path
+    ``` text
+    $.wallpapers[@random].user_name
+    ```
+  * Author URL JSON Path
+    ``` text
+    $.wallpapers[@random].user_id
+    ```
+  * Author URL Prefix
+    ``` text
+    https://alphacoders.com/author/view/
+    ```
 
 ## HD Wallpapers
 https://github.com/matjam/hd-wallpapers
 
 Originally from reddit, will accept PRs. Collection of nice 4K backgrounds.
 
-Request URL: `https://raw.githubusercontent.com/matjam/hd-wallpapers/master/backgrounds.json`
+* Domain
+  ``` text
+  https://github.com/matjam/hd-wallpapers
+  ```
+* Request URL
+  ``` text
+  https://raw.githubusercontent.com/matjam/hd-wallpapers/master/backgrounds.json
+  ```
+* Image info
+  * Image JSON Path
+    ``` text
+    $[@random].url
+    ```
 
-JSON Path: `$[@random].url`
+## Moebooru
+Imageboards based on Moebooru like [Konachan](https://konachan.net) and Yandere (currently broken)<br>
+API documentation can be found at https://konachan.net/help/api<br>
+Possible tags: https://konachan.net/help/cheatsheet
 
-Image URL prefix: (blank)
+* Domain
+  ``` text
+  https://konachan.net
+  ```
+* Request URL
+  ``` text
+  https://konachan.net/post.json?limit=5&page=1&tags=width:>=2560+height:>=1440+order:random+rating:safe
+  ```
+* Image info
+  * Image JSON Path
+    ``` text
+    $[@random].file_url
+    ```
+* Post info
+  * Post JSON Path
+    ``` text
+    $[@random].id
+    ```
+  * Post URL Prefix
+    ``` text
+    https://konachan.net/post/show/
+    ```
+* Author info
+  * Author JSON Path
+    ``` text
+    $[@random].author
+    ```
+  * Author URL JSON Path
+    ``` text
+    $[@random].creator_id
+    ```
+  * Author URL Prefix
+    ``` text
+    https://konachan.net/user/show/
+    ```
+
+## Danbooru
+Imageboards based on danbooru like [danbooru.donmai.us](https://danbooru.donmai.us/posts?tags=rating:general)<br>
+API documentation can be found at https://danbooru.donmai.us/wiki_pages/help:api<br>
+Possible tags and limitations (more than two tags need authentication): https://danbooru.donmai.us/wiki_pages/help:cheatsheet#dtext-n5
+
+
+* Domain
+  ``` text
+  https://danbooru.donmai.us/
+  ```
+* Request URL
+  ``` text
+  https://danbooru.donmai.us/posts.json?limit=5&page=1tags=ratio:1.5..2+width:>=2560+height:>=1440+order:random+rating:general
+  ```
+* Image info
+  * Image JSON Path
+    ``` text
+    $[@random].file_url
+    ```
+* Post info
+  * Post JSON Path
+    ``` text
+    $[@random].id
+    ```
+  * Post URL Prefix
+    ``` text
+    https://danbooru.donmai.us/posts/
+    ```
+* Author info
+  * Author JSON Path
+    ``` text
+    $[@random].tag_string_artist
+    ```
+  * Author URL JSON Path
+    ``` text
+    $[@random].uploader_id
+    ```
+  * Author URL Prefix
+    ``` text
+    https://danbooru.donmai.us/users/
+    ```
+
+<!-- Template to copy:
+* Domain
+  ``` text
+  https://example.com
+  ```
+* Request URL
+  ``` text
+  https://example.com/api/v1…
+  ```
+* Image info
+  * Image JSON Path
+    ``` text
+    $[@random].file_url
+    ```
+  * Image URL Prefix
+    ``` text
+    
+    ```
+* Post info
+  * Post JSON Path
+    ``` text
+    $[@random].id
+    ```
+  * Post URL Prefix
+    ``` text
+    https://example.com/post/show/
+    ```
+* Author info
+  * Author JSON Path
+    ``` text
+    $[@random].author
+    ```
+  * Author URL JSON Path
+    ``` text
+    $[@random].creator_id
+    ```
+  * Author URL Prefix
+    ``` text
+    https://example.com/user/show/
+    ```
+-->
