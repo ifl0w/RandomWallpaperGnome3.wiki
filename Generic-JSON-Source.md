@@ -273,6 +273,35 @@ Possible tags and limitations (more than two tags need authentication): https://
     https://danbooru.donmai.us/users/
     ```
 
+## Unsplash API
+With the deprecation of _source.unsplash.com_ is mandatory to use the **Unsplash API**, so this is a quick workaround waiting for the official support in the Gnome Extension.
+Follow [Unsplash official instructions](https://unsplash.com/documentation#creating-a-developer-account) to register a Developer Account and  obtain an app API Key, then use the [Random Photo API](https://unsplash.com/documentation#get-a-random-photo) to obtain a new wallpaper. Any additional filter (_orientation_, _content_filter_, etc.) can be added to Request URL after the count
+
+* Request URL
+  ``` text
+  https://api.unsplash.com/photos/random?client_id=[YOUR_API_KEY_HERE]&count=1
+  ```
+* Image info
+  * Image JSON Path
+    ``` text
+    $[0].urls.full
+    ```
+* Post info
+  * Post JSON Path
+    ``` text
+    $[0].links.html
+    ```
+* Author info
+  * Author JSON Path
+    ``` text
+    $[0].user.name
+    ```
+  * Author URL JSON Path
+    ``` text
+    $[0].user.links.html
+    ```
+
+
 <!-- Template to copy:
 * Domain
   ``` text
