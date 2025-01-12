@@ -6,3 +6,6 @@ You find a detailed description [here](https://github.com/ifl0w/RandomWallpaperG
 
 # Information about post commands:
 Variables and examples [here](https://github.com/ifl0w/RandomWallpaperGnome3/wiki/Post-commands)
+
+# Shortcut / Hotkey:
+You can find a detailed guide [here](https://github.com/ifl0w/RandomWallpaperGnome3/wiki/Creating-a-shortcut---hotkey)!
